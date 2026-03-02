@@ -1,0 +1,72 @@
+.watch-container {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.video-player {
+  margin-bottom: 2rem;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #000;
+}
+
+.video-player video {
+  width: 100%;
+  display: block;
+}
+
+.video-details {
+  color: #333;
+}
+
+.video-details h2 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.video-details p {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.video-meta {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  color: #666;
+}
+
+.btn-like {
+  margin-right: 1rem;
+  background: #ff6b6b;
+}
+
+.btn-like:hover {
+  background: #ff5252;
+}
+
+.btn-back {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.btn-back:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .watch-container {
+    padding: 1rem;
+  }
+
+  .video-meta {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
